@@ -6,14 +6,14 @@
     "app_version": "21.1.2",
     "server_status": "Connected",
     "mandatory_transfer": false,
-    "mandatory_transfer_url": "",
+    "mandatory_transfer_url": "https://www.mediafire.com/file/v4syw30wa326k7l/app-update.apk/file",
     "show_message": false,
     "message_text": "",
     "urls": {
-        "redirect": "https://key-ghostbot.vercel.app/",
+        "redirect": "https://www.mediafire.com/file/v4syw30wa326k7l/app-update.apk/file",
         "faq": "https://ghostfree.free.bg/Questions.html",
         "instagram": "https://www.instagram.com/ghost.auth",
-        "activation": "https://key-ghostbot.vercel.app/"
+        "activation": "https://www.mediafire.com/file/v4syw30wa326k7l/app-update.apk/file"
     },
     "design": {
         "app_title": "GHOST BOT",
