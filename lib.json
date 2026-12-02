@@ -1,9 +1,9 @@
 {
     "url": "https://cdn.jsdelivr.net/gh/ghost-auth/server@main/lib.zip",
-    "version": "21.1.2",
+    "version": "21.1.9",
     "bg_image": "https://cdn.jsdelivr.net/gh/ghost-auth/server@main/bg_image.jpg",
     "ff_version": "55 OB",
-    "app_version": "21.1.2",
+    "app_version": "21.1.9",
     "server_status": "Connected",
     "mandatory_transfer": false,
     "mandatory_transfer_url": "https://www.mediafire.com/file/v4syw30wa326k7l/app-update.apk/file",
