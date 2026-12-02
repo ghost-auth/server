@@ -1,14 +1,14 @@
 {
     "url": "https://cdn.jsdelivr.net/gh/ghost-auth/server@main/lib.zip",
-    "version": "21.1.9",
+    "version": "21.5.9",
     "bg_image": "https://cdn.jsdelivr.net/gh/ghost-auth/server@main/bg_image.jpg",
     "ff_version": "55 OB",
-    "app_version": "21.1.9",
+    "app_version": "21.5.9",
     "server_status": "Connected",
     "mandatory_transfer": false,
     "mandatory_transfer_url": "https://www.mediafire.com/file/v4syw30wa326k7l/app-update.apk/file",
-    "show_message": false,
-    "message_text": "",
+    "show_message": true,
+    "message_text": "العربية\n\n📢 تنبيه مهم – UPDATE 2.0.18\n\nلكل من يواجه مشكلة عند الضغط على زر Get Key ويتم توجيهه إلى Instagram:\n\nهذا ليس خللاً في التطبيق، بل تنبيه يطلب منك زيارة قناتنا للحصول على التحديث الجديد.\n\nيرجى تثبيت أحدث إصدار من التطبيق 2.0.18 لحل المشكلة.\n\n⚠️ نرجو عدم تكرار الأسئلة حول هذا الموضوع. تابعوا قناتنا على Instagram لمعرفة طريقة التحديث ومتابعة آخر المستجدات.\n\n━━━━━━━━━━━━━━━━━━━━\n\n English\n\n📢 Important Notice – UPDATE 2.0.18\n\nIf you are redirected to Instagram after pressing the Get Key button, this is not an app issue. It is an update notice directing you to our official channel.\n\nPlease install the latest version 2.0.18 to resolve the issue.\n\n⚠️ Please avoid repeated questions about this. Follow our Instagram channel for update instructions and the latest announcements.\n\n━━━━━━━━━━━━━━━━━━━━\n\n हिन्दी\n\n📢 महत्वपूर्ण सूचना – UPDATE 2.0.18\n\nयदि Get Key बटन दबाने पर आपको Instagram पर भेजा जाता है, तो यह ऐप की समस्या नहीं है। यह एक अपडेट नोटिस है, जो आपको हमारे आधिकारिक चैनल पर जाने के लिए कहता है।\n\nसमस्या को हल करने के लिए कृपया ऐप का नवीनतम संस्करण 2.0.18 इंस्टॉल करें।\n\n⚠️ कृपया इस विषय पर बार-बार सवाल न पूछें। अपडेट की जानकारी और नए समाचारों के लिए हमारे Instagram चैनल को फॉलो करें।",
     "urls": {
         "redirect": "https://www.instagram.com/channel/AbYPiwfWIUC_8CtD/",
         "faq": "https://ghostfree.free.bg/Questions.html",
